@@ -2,4 +2,4 @@
 
 ## Testing
 
-Testing information: [[Testing Information]testing]
+Testing information: [Testing Information](testing)
