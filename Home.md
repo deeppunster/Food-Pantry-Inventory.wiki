@@ -3,3 +3,21 @@
 ## Testing
 
 Testing information: [Testing Information](testing)
+
+## Infrastructure
+
+Infrastructure information: [Infrastructure Information](infrastructure)
+
+## Updates 
+
+Update information: [Update Information](updates)
+
+## Dev-ops
+
+Dev-Ops information: [Dev-op Information](devops)
+
+## Documentation
+
+Documentation information: [Documentation Information](documentation)
+
+--more--
